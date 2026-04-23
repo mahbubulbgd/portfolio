@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Mahbubul Alam | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <span class="font-bold text-xl tracking-tight text-blue-600">Portfolio</span>
+            <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-wider">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#experience" class="hover:text-blue-600 transition">Experience</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 space-y-6 text-center md:text-left">
+                <h2 class="text-blue-600 font-semibold tracking-wide uppercase">Front-End Web Developer</h2>
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight">Mohammad Mahbubul Alam</h1>
+                <p class="text-lg text-slate-600 max-w-lg">
+                    A motivated professional with a B.Sc. in CSE and over 8 years of experience in IT and web
+                    development. Passionate about building responsive interfaces and clean UI/UX.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
+                    <!-- Download CV Button -->
+                    <a href="Mahbubul_Alam_CV.pdf" download="Mohammad_Mahbubul_Alam_CV.pdf"
+                        class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200 flex items-center gap-2">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                    <a href="#contact"
+                        class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Hire
+                        Me</a>
+                    <a href="https://mahbubulbgd.github.io/s4automation/" target="_blank"
+                        class="border border-slate-300 px-8 py-3 rounded-lg font-semibold hover:bg-slate-100 transition">View
+                        Live Project</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-blue-600 rounded-2xl rotate-6 opacity-10"></div>
+                    <img src="Mahbubul_Alam_Pic.png" alt="Mohammad Mahbubul Alam"
+                        class="relative z-10 w-full h-full object-cover rounded-2xl shadow-2xl border-4 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold">Core Skills</h3>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Web Dev -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div
+                        class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Web Development</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript.
+                    </p>
+                </div>
+                <!-- Tools -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div
+                        class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Tools & Design</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">Adobe Photoshop, Figma, Adobe Premiere Pro and MS
+                        Office.
+                    </p>
+                </div>
+                <!-- IT/Networking -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div
+                        class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">IT & Networking</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">CCNA certified, LAN Setup, and Router
+                        Configuration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold">Work Experience</h3>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            <div class="space-y-12">
+                <!-- Exp 1 -->
+                <div class="flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-blue-600 font-bold">2024 — 2026</span>
+                    </div>
+                    <div class="md:w-3/4 border-l-2 border-slate-200 pl-8 relative">
+                        <div class="absolute w-4 h-4 bg-blue-600 rounded-full -left-[9px] top-1"></div>
+                        <h4 class="text-xl font-bold">Front-End Web Developer</h4>
+                        <p class="text-slate-500 mb-4">S4Automation Singapore Pte. Ltd.</p>
+                        <ul class="list-disc list-outside ml-4 text-slate-600 space-y-2">
+                            <li>Developed responsive and user-friendly web interfaces.</li>
+                            <li>Improved performance and UI/UX design quality.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Exp 2 -->
+                <div class="flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-blue-600 font-bold">2021 — 2024</span>
+                    </div>
+                    <div class="md:w-3/4 border-l-2 border-slate-200 pl-8 relative">
+                        <div class="absolute w-4 h-4 bg-slate-300 rounded-full -left-[9px] top-1"></div>
+                        <h4 class="text-xl font-bold">Digital Marketer</h4>
+                        <p class="text-slate-500 mb-4">BGD Group</p>
+                        <ul class="list-disc list-outside ml-4 text-slate-600 space-y-2">
+                            <li>Managed online marketing and designed promotional graphics.</li>
+                            <li>Increased audience engagement and brand visibility.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Exp 3 -->
+                <div class="flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-blue-600 font-bold">2016 — 2020</span>
+                    </div>
+                    <div class="md:w-3/4 border-l-2 border-slate-200 pl-8 relative">
+                        <div class="absolute w-4 h-4 bg-slate-300 rounded-full -left-[9px] top-1"></div>
+                        <h4 class="text-xl font-bold">ICT Teacher</h4>
+                        <p class="text-slate-500 mb-4">MDC Model Institute</p>
+                        <p class="text-slate-600">Guided students in basic programming and computer fundamentals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Bio -->
+    <section class="py-20 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-16">
+            <div>
+                <h3 class="text-2xl font-bold mb-8 italic">Mohammad Mahbubul Alam</h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-blue-400 font-semibold mb-1">B.Sc. in CSE</h4>
+                        <p class="text-slate-400">BUBT | 2015</p>
+                    </div>
+                    <div>
+                        <h4 class="text-blue-400 font-semibold mb-1">Diploma in Computer Technology</h4>
+                        <p class="text-slate-400">AUST | 2010</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-800 p-8 rounded-xl">
+                <h3 class="text-xl font-bold mb-6">Personal Details</h3>
+                <div class="grid grid-cols-2 gap-y-4 text-sm">
+                    <span class="text-slate-400">Date of Birth:</span> <span>July 6, 1986</span>
+                    <span class="text-slate-400">Nationality:</span> <span>Bangladeshi</span>
+                    <span class="text-slate-400">Location:</span> <span>Mirpur, Dhaka</span>
+                    <span class="text-slate-400">Status:</span> <span>Married</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-4">Get In Touch</h3>
+            <p class="text-slate-600 mb-12">I'm currently available for freelance or full-time opportunities.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="flex items-center justify-center gap-4 p-6 bg-slate-50 rounded-lg">
+                    <i class="fas fa-envelope text-blue-600 text-xl"></i>
+                    <span class="font-medium">mahbubul.alam.eng@gmail.com</span>
+                </div>
+                <div class="flex items-center justify-center gap-4 p-6 bg-slate-50 rounded-lg">
+                    <i class="fas fa-phone text-blue-600 text-xl"></i>
+                    <span class="font-medium">+88 01616558866 (WhatsApp)</span>
+                </div>
+            </div>
+            <div class="flex justify-center space-x-6 text-2xl text-slate-400">
+                <!-- <a href="#" class="hover:text-blue-600 transition"><i class="fab fa-linkedin"></i></a> -->
+                <a href="https://github.com/mahbubulbgd" class="hover:text-blue-600 transition"><i
+                        class="fab fa-github"></i></a>
+
+                <a href="https://wa.me/+8801616558866" class="hover:text-blue-600 transition" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i></a>
+
+
+                <!-- <a href="mailto:mahbubul.alam.eng@gmail.com" class="hover:text-blue-600 transition" target="_blank">
+                    <i class="fa-solid fa-envelope"></i>
+                </a> -->
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-200 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Mohammad Mahbubul Alam. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        btn.addEventListener('click', () => {
+            alert("Mobile menu clicked! (Connect your links to finish the interactivity)");
+        });
+    </script>
+</body>
+
+</html>
